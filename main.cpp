@@ -40,16 +40,35 @@ void mod_cycle() {
     (void)acc;
 }
 
+void leading_zeros() {
+    unsigned int n = 0b000101u;
+    int zeros = 0;
+    while ((n & 1u) == 0u) { zeros += 1; n >>= 1; }
+    (void)zeros;
+}
+
+void half_value() {
+    int x = 85;
+    int half = x / 2;
+    (void)half;
+}
+
 extern "C" int sable_cove();
-extern "C" void misty_vale();
-extern "C" void still_boulder();
+extern "C" void swift_spruce();
+extern "C" void clever_ember();
+extern "C" void brisk_meadow();
+extern "C" void brisk_haven();
 
 int main() {
     sort_small();
     least_multiple();
     integer_sqrt();
     mod_cycle();
-    misty_vale();
-    still_boulder();
+    leading_zeros();
+    half_value();
+    swift_spruce();
+    clever_ember();
+    brisk_meadow();
+    brisk_haven();
     return sable_cove();
 }
