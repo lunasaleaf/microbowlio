@@ -15,18 +15,6 @@ void sort_small() {
     (void)values[0];
 }
 
-void least_multiple() {
-    int a = 6, b = 8;
-    int x = a, y = b;
-    while (y != 0) {
-        int t = x % y;
-        x = y;
-        y = t;
-    }
-    int lcm = a / x * b;
-    (void)lcm;
-}
-
 void integer_sqrt() {
     int n = 50;
     int root = 0;
@@ -54,21 +42,18 @@ void half_value() {
 }
 
 extern "C" int sable_cove();
-extern "C" void swift_spruce();
-extern "C" void clever_ember();
-extern "C" void brisk_meadow();
-extern "C" void brisk_haven();
+extern "C" void swift_prism();
+extern "C" void golden_lantern();
+extern "C" void bright_grove();
 
 int main() {
     sort_small();
-    least_multiple();
     integer_sqrt();
     mod_cycle();
     leading_zeros();
     half_value();
-    swift_spruce();
-    clever_ember();
-    brisk_meadow();
-    brisk_haven();
+    swift_prism();
+    golden_lantern();
+    bright_grove();
     return sable_cove();
 }
