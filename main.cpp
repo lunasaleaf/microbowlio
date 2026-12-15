@@ -41,6 +41,25 @@ void half_value() {
     (void)half;
 }
 
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
+void digit_count() {
+    int n = 1234567;
+    int digits = 0;
+    while (n > 0) { digits += 1; n /= 10; }
+    (void)digits;
+}
+
 extern "C" int sable_cove();
 extern "C" void swift_prism();
 extern "C" void golden_lantern();
@@ -52,8 +71,11 @@ int main() {
     mod_cycle();
     leading_zeros();
     half_value();
+    least_multiple();
+    digit_count();
     swift_prism();
     golden_lantern();
     bright_grove();
+    return sable_cove();
     return sable_cove();
 }
