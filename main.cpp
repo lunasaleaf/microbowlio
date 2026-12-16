@@ -48,6 +48,24 @@ void digit_count() {
     (void)digits;
 }
 
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
+void min_of_two() {
+    int a = 33, b = 57;
+    int m = (a < b) ? a : b;
+    (void)m;
+}
+
 extern "C" int sable_cove();
 extern "C" void swift_prism();
 extern "C" void golden_lantern();
@@ -60,9 +78,12 @@ int main() {
     leading_zeros();
     half_value();
     digit_count();
+    least_multiple();
+    min_of_two();
     swift_prism();
     golden_lantern();
     bright_grove();
+    return sable_cove();
     return sable_cove();
     return sable_cove();
     return sable_cove();
