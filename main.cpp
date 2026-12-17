@@ -63,6 +63,24 @@ void char_frequency() {
     (void)count;
 }
 
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
+void double_value() {
+    int x = 21;
+    int doubled = x * 2;
+    (void)doubled;
+}
+
 extern "C" int sable_cove();
 extern "C" void swift_prism();
 extern "C" void golden_lantern();
@@ -77,9 +95,12 @@ int main() {
     digit_count();
     min_of_two();
     char_frequency();
+    least_multiple();
+    double_value();
     swift_prism();
     golden_lantern();
     bright_grove();
+    return sable_cove();
     return sable_cove();
     return sable_cove();
     return sable_cove();
