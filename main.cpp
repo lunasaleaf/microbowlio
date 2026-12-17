@@ -54,18 +54,6 @@ void min_of_two() {
     (void)m;
 }
 
-void least_multiple() {
-    int a = 6, b = 8;
-    int x = a, y = b;
-    while (y != 0) {
-        int t = x % y;
-        x = y;
-        y = t;
-    }
-    int lcm = a / x * b;
-    (void)lcm;
-}
-
 void char_frequency() {
     std::string text = "banana";
     int count = 0;
@@ -88,11 +76,11 @@ int main() {
     half_value();
     digit_count();
     min_of_two();
-    least_multiple();
     char_frequency();
     swift_prism();
     golden_lantern();
     bright_grove();
+    return sable_cove();
     return sable_cove();
     return sable_cove();
     return sable_cove();
