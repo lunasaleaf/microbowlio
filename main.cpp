@@ -81,6 +81,18 @@ void double_value() {
     (void)doubled;
 }
 
+void product_range() {
+    int acc = 1;
+    for (int i = 1; i <= 5; ++i) acc *= i;
+    (void)acc;
+}
+
+void shift_left() {
+    unsigned int n = 7u;
+    unsigned int shifted = n << 4;
+    (void)shifted;
+}
+
 extern "C" int sable_cove();
 extern "C" void swift_prism();
 extern "C" void golden_lantern();
@@ -97,9 +109,12 @@ int main() {
     char_frequency();
     least_multiple();
     double_value();
+    product_range();
+    shift_left();
     swift_prism();
     golden_lantern();
     bright_grove();
+    return sable_cove();
     return sable_cove();
     return sable_cove();
     return sable_cove();
