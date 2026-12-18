@@ -35,12 +35,6 @@ void leading_zeros() {
     (void)zeros;
 }
 
-void half_value() {
-    int x = 85;
-    int half = x / 2;
-    (void)half;
-}
-
 void digit_count() {
     int n = 1234567;
     int digits = 0;
@@ -91,7 +85,6 @@ int main() {
     integer_sqrt();
     mod_cycle();
     leading_zeros();
-    half_value();
     digit_count();
     min_of_two();
     char_frequency();
@@ -101,6 +94,7 @@ int main() {
     swift_prism();
     golden_lantern();
     bright_grove();
+    return sable_cove();
     return sable_cove();
     return sable_cove();
     return sable_cove();
