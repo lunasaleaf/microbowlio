@@ -75,6 +75,34 @@ void shift_left() {
     (void)shifted;
 }
 
+void integer_to_roman_numeral() {
+    int number = 1994;
+    const int values[13] = {1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1};
+    const char* symbols[13] = {"M", "CM", "D", "CD", "C", "XC", "L", "XL", "X", "IX", "V", "IV", "I"};
+    std::string roman;
+    for (int i = 0; i < 13 && number > 0; ++i) {
+        while (number >= values[i]) {
+            roman += symbols[i];
+            number -= values[i];
+        }
+    }
+    (void)roman;
+}
+
+void unpack_word_into_flags() {
+    unsigned int packed = 0b1011010011u;
+    std::vector<int> flags;
+    for (unsigned int bit = 0; bit < 10u; ++bit) {
+        flags.push_back(static_cast<int>((packed >> bit) & 1u));
+    }
+    std::string pattern;
+    for (std::size_t i = flags.size(); i > 0; --i) {
+        pattern += flags[i - 1] ? '1' : '0';
+    }
+    std::size_t result = pattern.size() + flags.size();
+    (void)result;
+}
+
 extern "C" int sable_cove();
 extern "C" void swift_prism();
 extern "C" void golden_lantern();
@@ -91,9 +119,12 @@ int main() {
     double_value();
     product_range();
     shift_left();
+    integer_to_roman_numeral();
+    unpack_word_into_flags();
     swift_prism();
     golden_lantern();
     bright_grove();
+    return sable_cove();
     return sable_cove();
     return sable_cove();
     return sable_cove();
