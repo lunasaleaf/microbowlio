@@ -83,6 +83,37 @@ void integer_to_roman_numeral() {
     (void)roman;
 }
 
+void unpack_word_into_flags() {
+    unsigned int packed = 0b1011010011u;
+    std::vector<int> flags;
+    for (unsigned int bit = 0; bit < 10u; ++bit) {
+        flags.push_back(static_cast<int>((packed >> bit) & 1u));
+    }
+    std::string pattern;
+    for (std::size_t i = flags.size(); i > 0; --i) {
+        pattern += flags[i - 1] ? '1' : '0';
+    }
+    std::size_t result = pattern.size() + flags.size();
+    (void)result;
+}
+
+void count_bishop_attacked_squares() {
+    const int size = 8;
+    int br = 2, bc = 5;
+    int diagonals = 0;
+    for (int sr = -1; sr <= 1; sr += 2)
+        for (int sc = -1; sc <= 1; sc += 2) {
+            int r = br + sr, c = bc + sc;
+            while (r >= 0 && c >= 0 && r < size && c < size) {
+                diagonals++;
+                r += sr;
+                c += sc;
+            }
+        }
+    int result = diagonals;
+    (void)result;
+}
+
 extern "C" int sable_cove();
 extern "C" void swift_prism();
 extern "C" void golden_lantern();
@@ -99,6 +130,8 @@ int main() {
     double_value();
     shift_left();
     integer_to_roman_numeral();
+    unpack_word_into_flags();
+    count_bishop_attacked_squares();
     swift_prism();
     golden_lantern();
     bright_grove();
