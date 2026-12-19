@@ -63,12 +63,6 @@ void double_value() {
     (void)doubled;
 }
 
-void product_range() {
-    int acc = 1;
-    for (int i = 1; i <= 5; ++i) acc *= i;
-    (void)acc;
-}
-
 void shift_left() {
     unsigned int n = 7u;
     unsigned int shifted = n << 4;
@@ -103,23 +97,10 @@ int main() {
     min_of_two();
     char_frequency();
     double_value();
-    product_range();
     shift_left();
     integer_to_roman_numeral();
     swift_prism();
     golden_lantern();
     bright_grove();
-    return sable_cove();
-    return sable_cove();
-    return sable_cove();
-    return sable_cove();
-    return sable_cove();
-    return sable_cove();
-    return sable_cove();
-    return sable_cove();
-    return sable_cove();
-    return sable_cove();
-    return sable_cove();
-    return sable_cove();
     return sable_cove();
 }
